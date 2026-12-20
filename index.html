@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+
+    <title>LA LUJURIA | Beat Catalog</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span class="logo-icon">♫</span>
+                <span>LA LUJURIA</span>
+            </div>
+
+            <nav class="navigation">
+
+                <a href="#" class="nav-link active">
+                    <span>⌂</span> Inicio
+                </a>
+
+                <a href="#catalog" class="nav-link">
+                    <span>⌕</span> Buscar beats
+                </a>
+
+                <a href="#catalog" class="nav-link">
+                    <span>♫</span> Mi catálogo
+                </a>
+
+            </nav>
+
+            <div class="sidebar-library">
+                <div class="library-icon">♫</div>
+                <h3>Tu biblioteca</h3>
+                <p>Explora mis sonidos y encuentra tu próxima inspiración.</p>
+
+                <a href="#catalog" class="library-link">
+                    Explorar catálogo
+                </a>
+            </div>
+
+            <div class="sidebar-footer">
+                <span>LA LUJURIA</span>
+                <p>Independent music producer</p>
+                <p class="footer-version">EST. 2026</p>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div class="navigation-arrows">
+                    <button class="circle-button" type="button" aria-label="Anterior">‹</button>
+                    <button class="circle-button" type="button" aria-label="Siguiente">›</button>
+                </div>
+
+                <div class="search-container">
+                    <span>⌕</span>
+
+                    <input
+                        type="text"
+                        id="search-input"
+                        placeholder="Busca por nombre, género, BPM..."
+                        aria-label="Buscar beats"
+                    >
+
+                    <span class="search-shortcut">⌘ K</span>
+                </div>
+
+                <div class="profile">
+                    <div class="profile-avatar">L</div>
+                    <span>Producer</span>
+                </div>
+
+            </header>
+
+
+            <!-- HERO -->
+            <section class="hero">
+
+                <div class="hero-glow"></div>
+                <div class="hero-decoration"></div>
+
+                <div class="hero-content">
+
+                    <span class="hero-label">
+                        <span class="status-dot"></span>
+                        BeatMaker Independiente :D
+                    </span>
+
+                    <h1>
+                        Encuentra tu próximo hit con algunos de mis<br>
+                        <span>beats exclusivos</span>
+                    </h1>
+
+                    <p>
+                        Instrumentales creados exclusivamente
+                        para un solo comprador y es EXCLUSIVAMENTE TUYO.
+                        
+                    </p>
+
+                    <!-- EXCLUSIVE NOTICE -->
+                    <div class="exclusive-notice">
+
+                        <span class="exclusive-icon">♛</span>
+
+                        <div>
+                            <strong>EXCLUSIVE BEATS ONLY</strong>
+
+                            <p>
+                                Todos los beats disponibles para la venta son exclusivos.
+                                Cada instrumental está destinado a un solo comprador.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <a href="#catalog" class="hero-button">
+                        Explorar beats
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+                <div class="hero-brand">
+                    <span>LL</span>
+                    <small>LA LUJURIA</small>
+                </div>
+
+                <div class="hero-bottom-label">
+                    SOUND IS AN ATTITUDE
+                </div>
+
+            </section>
+
+
+            <!-- CATALOG -->
+            <section class="catalog" id="catalog">
+
+                <div class="section-header">
+
+                    <div>
+                        <span class="section-eyebrow">DESCUBRE MIS BEATS</span>
+                        <h2>Mi catálogo<span class="title-dot">.</span></h2>
+                        <p>Todos mis instrumentales en un solo lugar.</p>
+                    </div>
+
+                    <span id="beat-count" class="beat-count">0 beats</span>
+
+                </div>
+
+                <div class="beat-grid" id="beat-grid">
+                    <!-- Los beats se generan desde JavaScript -->
+                </div>
+
+                <p class="empty-message" id="empty-message">
+                    No se encontraron beats.
+                </p>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="footer">
+
+                <div class="footer-brand">LA LUJURIA</div>
+
+                <p>© 2026 LA LUJURIA. All rights reserved.</p>
+
+                
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- AUDIO PLAYER -->
+    <footer class="music-player">
+
+        <div class="player-glow"></div>
+
+        <!-- CURRENT BEAT -->
+        <div class="current-track">
+
+            <div class="current-cover-wrapper">
+
+                <img
+                    id="current-cover"
+                    src=""
+                    alt="Portada del beat"
+                >
+
+                <div class="cover-overlay"></div>
+
+            </div>
+
+            <div class="track-info">
+
+                <h4 id="current-title">Selecciona un beat</h4>
+
+                <p id="current-genre">LA LUJURIA</p>
+
+            </div>
+
+            <span class="track-equalizer">♫</span>
+
+        </div>
+
+
+        <!-- PLAYER CONTROLS -->
+        <div class="player-center">
+
+            <div class="player-buttons">
+
+                <button id="previous-button" title="Anterior" aria-label="Beat anterior">
+                    |◀
+                </button>
+
+                <button id="play-button" class="main-play" title="Reproducir" aria-label="Reproducir">
+                    ▶
+                </button>
+
+                <button id="next-button" title="Siguiente" aria-label="Siguiente beat">
+                    ▶|
+                </button>
+
+            </div>
+
+            <div class="progress-container">
+
+                <span id="current-time">0:00</span>
+
+                <input
+                    type="range"
+                    id="progress"
+                    min="0"
+                    max="100"
+                    value="0"
+                    aria-label="Progreso del audio"
+                >
+
+                <span id="duration">0:00</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- VOLUME -->
+        <div class="volume-container">
+
+            <span>♫</span>
+
+            <input
+                type="range"
+                id="volume"
+                min="0"
+                max="1"
+                step="0.01"
+                value="0.7"
+                aria-label="Volumen"
+            >
+
+        </div>
+
+    </footer>
+
+
+    <!-- AUDIO ELEMENT -->
+    <audio id="audio-player" preload="metadata"></audio>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

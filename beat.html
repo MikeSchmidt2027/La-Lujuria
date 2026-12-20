@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LA LUJURIA | Beat Details</title>
+
+    <link rel="stylesheet" href="beat.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">LA LUJURIA</a>
+
+        <nav>
+            <a href="index.html">CATÁLOGO</a>
+            <a href="index.html">BEATS</a>
+        </nav>
+
+    </header>
+
+    <main class="beat-page">
+
+        <section class="beat-information">
+
+            <img id="detail-cover" src="" alt="Portada del beat">
+
+            <div class="beat-data">
+
+                <span class="producer">LA LUJURIA PRODUCTIONS</span>
+
+                <h1 id="detail-title">Nombre del beat</h1>
+
+                <div class="metadata">
+
+                    <span id="detail-genre"></span>
+                    <span id="detail-bpm"></span>
+                    <span id="detail-key"></span>
+
+                </div>
+
+                <div class="actions">
+
+                    <button id="detail-play">▶ PLAY</button>
+
+                    <button id="share-button">↗ SHARE</button>
+
+                    <!-- BOTÓN DE COMPRA -->
+                    <a
+                        href="https://www.tiktok.com/@la.lujuria73"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="buy-button"
+                        aria-label="Contactar por TikTok para comprar este beat"
+                        title="Comprar este beat"
+                    >
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="wave-section">
+
+            <div class="wave-header">
+
+                <h2>LISTEN TO THE BEAT</h2>
+
+                <span class="wave-status">● AUDIO PLAYER</span>
+
+            </div>
+
+            <canvas id="waveform"></canvas>
+
+            <div class="wave-time">
+
+                <span id="wave-current">0:00</span>
+
+                <span id="wave-duration">0:00</span>
+
+            </div>
+
+            <div class="wave-controls">
+
+                <button id="wave-play" aria-label="Reproducir">▶</button>
+
+                <span id="wave-track-name">LA LUJURIA</span>
+
+                <span class="wave-quality">WAV AUDIO</span>
+
+            </div>
+
+            <audio id="detail-audio" preload="metadata"></audio>
+
+        </section>
+
+
+        <a href="index.html" class="back-link">
+            ← VOLVER AL CATÁLOGO
+        </a>
+
+    </main>
+
+    <script src="beat.js"></script>
+
+</body>
+</html>

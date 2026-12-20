@@ -1,0 +1,371 @@
+
+/* ==========================================
+   LA LUJURIA — BEAT DETAILS
+   BLACK / DARK GRAY / RED
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+
+.navbar {
+    height: 75px;
+    background: #101010;
+    border-bottom: 1px solid rgba(181, 18, 32, 0.2);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 5%;
+}
+
+.logo {
+    color: #E32636;
+    font-size: 25px;
+    font-weight: 900;
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: 0.2s;
+}
+
+.logo:hover {
+    color: #FF6670;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    color: #AAAAAA;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.navbar nav a:hover {
+    color: #E32636;
+}
+
+/* MAIN PAGE */
+
+.beat-page {
+    width: 85%;
+    max-width: 1250px;
+    margin: 70px auto;
+}
+
+/* BEAT INFORMATION */
+
+.beat-information {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+#detail-cover {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+
+    box-shadow: 0 0 35px rgba(181, 18, 32, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.beat-data {
+    flex: 1;
+}
+
+.producer {
+    color: #E32636;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.beat-data h1 {
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.metadata {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    color: #AAAAAA;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+/* BUTTONS */
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.actions button {
+    border: none;
+    padding: 15px 25px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+
+    background: #B51220;
+    color: white;
+
+    transition: 0.2s;
+}
+
+.actions button:hover {
+    background: #E32636;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 18px rgba(181, 18, 32, 0.25);
+}
+
+#share-button {
+    background: #252525;
+    border: 1px solid #393939;
+}
+
+#share-button:hover {
+    background: #383838;
+    border-color: #B51220;
+}
+
+/* BUY BUTTON - TIKTOK */
+
+.buy-button {
+    width: 52px;
+    height: 52px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #FFFFFF;
+    color: #171717;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 21px;
+    text-decoration: none;
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.buy-button:hover {
+    background: #E32636;
+    color: #FFFFFF;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 20px rgba(181, 18, 32, 0.3);
+}
+
+.buy-button:active {
+    transform: scale(0.95);
+}
+
+/* WAVEFORM PLAYER */
+
+.wave-section {
+    margin-top: 65px;
+    padding: 30px;
+
+    background:
+        radial-gradient(
+            ellipse at top,
+            #242424 0%,
+            #141414 65%
+        );
+
+    border: 1px solid #383838;
+    border-top: 2px solid #B51220;
+    border-radius: 12px;
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+}
+
+.wave-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.wave-section h2 {
+    font-size: 15px;
+    letter-spacing: 2px;
+    color: #FFFFFF;
+}
+
+.wave-status {
+    color: #E32636;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#waveform {
+    display: block;
+    width: 100%;
+    height: 125px;
+    cursor: pointer;
+    margin: 12px 0;
+    touch-action: pan-y;
+}
+
+.wave-time {
+    display: flex;
+    justify-content: space-between;
+    color: #999999;
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+}
+
+.wave-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #333333;
+}
+
+#wave-play {
+    width: 48px;
+    height: 48px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #B51220;
+    color: white;
+
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#wave-play:hover {
+    background: #E32636;
+    transform: scale(1.06);
+
+    box-shadow: 0 0 20px rgba(181, 18, 32, 0.35);
+}
+
+#wave-track-name {
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.wave-quality {
+    margin-left: auto;
+    color: #888888;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* BACK LINK */
+
+.back-link {
+    display: inline-block;
+    margin-top: 35px;
+
+    color: #E32636;
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.back-link:hover {
+    color: #FF6670;
+    transform: translateX(-3px);
+}
+
+/* ACCESSIBILITY */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #E32636;
+    outline-offset: 3px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .navbar nav {
+        gap: 15px;
+    }
+
+    .navbar nav a {
+        font-size: 11px;
+    }
+
+    .beat-page {
+        width: 90%;
+        margin-top: 35px;
+    }
+
+    .beat-information {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #detail-cover {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        aspect-ratio: 1;
+    }
+
+    .beat-data h1 {
+        font-size: 28px;
+    }
+
+    .wave-section {
+        padding: 20px;
+        margin-top: 40px;
+    }
+
+    .wave-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    #waveform {
+        height: 100px;
+    }
+
+    .actions {
+        flex-wrap: wrap;
+    }
+
+}
